@@ -1,0 +1,13 @@
+{
+  "name": "Emmy Homes Realty Carousel Studio",
+  "short_name": "Emmy Homes Studio",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#1172BE",
+  "theme_color": "#1172BE",
+  "icons": [
+    {"src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any maskable"},
+    {"src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable"}
+  ]
+}
